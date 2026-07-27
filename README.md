@@ -6,7 +6,7 @@ An AI-powered HR analytics app that predicts whether an employee is **likely to 
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Model-SVM-informational)
 
-🔗 **Live App:** [App](https://employee-attrition-prediction-166.streamlit.app/)
+🔗 **Live App:** [Live App](https://employee-attrition-prediction-177.streamlit.app/)
 
 ---
 
